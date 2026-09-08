@@ -1,0 +1,16 @@
+algoritmo
+var
+idadepai:inteiro
+idadefilho:inteiro
+somaidades:inteiro
+inicio
+escreva("Digite a idade do pai:" )
+leia(idadepai)
+
+escreva("Digite a idade do filho: ")
+leia(idadefilho)
+
+somaidades <- idadepai + idadefilho
+
+escreva("A soma das idades é: ", somaidades)
+fimalgoritmo
